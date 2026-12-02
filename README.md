@@ -27,3 +27,5 @@ internet ──HTTPS──> edge Wokku ──HTTP──> Caddy ($PORT)
 
 Repo ini harus **publik** supaya akun Wokku mana pun bisa
 menghubungkannya (`github_connect`) dari panel generator.
+
+<!-- deploy trigger: 2026-12-02 -->
