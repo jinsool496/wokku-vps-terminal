@@ -1,0 +1,12 @@
+{
+	auto_https off
+	admin off
+}
+
+:$PORT {
+	@vl path $VL_PATH
+	reverse_proxy @vl 127.0.0.1:10000
+	@tj path $TJ_PATH
+	reverse_proxy @tj 127.0.0.1:10001
+	reverse_proxy 127.0.0.1:8081
+}
